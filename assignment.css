@@ -1,0 +1,112 @@
+:root {
+    --text-color: #fff;
+    --bg-color: #000;
+    --spacing-lg: 3rem; 
+    
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    
+}
+.portfolio-grid,
+.skills-grid {
+        display: grid;
+   
+    grid-template-columns: 1fr; 
+    gap: var(--spacing-lg);
+    padding: var(--spacing-lg) 1rem;
+}
+
+@media (min-width: 768px) {
+    
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+   
+    .skills-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+@media (min-width: 1200px) {
+    
+    .portfolio-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+        .skills-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+<div class="skill-card">
+    <div class="circle-container" data-percent="90">
+        <span class="skill-percent">90%</span> 
+        </div>
+    <p class="skill-label">UI Design</p> 
+</div>
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+}
+
+.skill-label {
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+
+.circle-container {
+    --size: 8rem;
+    --percent: 90;
+    --fill-color: #e94d8f; 
+    --bg-color: #333; 
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    
+    
+    background: 
+        conic-gradient(
+            var(--fill-color) calc(var(--percent) * 1%),
+            var(--bg-color) 0 
+);
+    
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+.skill-percent {
+   
+    background: #000; 
+    width: 80%;
+    height: 80%;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    z-index: 2;
+}
+:root {
+    --space-xs: 0.5rem;   /* 8px */
+    --space-sm: 1rem;     /* 16px */
+    --space-md: 2rem;     /* 32px */
+    --space-lg: 3rem;     /* 48px */
+    --space-xl: 5rem;     /* 80px */
+}
+
+.portfolio-section {
+    padding-top: var(--space-xl);
+    margin-bottom: var(--space-lg);
+}
